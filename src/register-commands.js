@@ -1,5 +1,7 @@
-import "dotenv/config";
 import { registerCommands } from "./commands.js";
+import { existsSync } from "node:fs";
+
+if (existsSync(".env")) process.loadEnvFile();
 
 try {
   await registerCommands({

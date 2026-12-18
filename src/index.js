@@ -1,9 +1,11 @@
-import "dotenv/config";
+import { existsSync } from "node:fs";
 import { mkdir } from "node:fs/promises";
 import path from "node:path";
 import { Client, GatewayIntentBits, MessageFlags } from "discord.js";
 import { openDatabase } from "./db.js";
 import { isTeamManager } from "./commands.js";
+
+if (existsSync(".env")) process.loadEnvFile();
 
 const token = process.env.DISCORD_TOKEN;
 if (!token) throw new Error("DISCORD_TOKEN muss gesetzt sein.");

@@ -4,7 +4,7 @@ Ein Discord-Bot für Teammitglieder und Rollen, wöchentliche Verfügbarkeit, Sc
 
 ## Voraussetzungen
 
-- Node.js 20 oder neuer
+- Node.js 20.12 oder neuer
 - Eine Discord-Anwendung und ein Bot-Token im [Discord Developer Portal](https://discord.com/developers/applications)
 - Bot-Einladung mit den Berechtigungen **Manage Roles** (nur falls der Bot Teamrollen zuweisen soll) und **Send Messages**. Benötigte OAuth2-Scopes: `bot` und `applications.commands`.
 
